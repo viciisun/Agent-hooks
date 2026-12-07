@@ -4,6 +4,8 @@
 
 A collection of hooks for safer, more automated Claude Code workflows. Each hook lives in its own directory and is self-contained.
 
+Part of **Loadout**, my personal agent setup; its other two parts, `dotfiles` and `skills`, are private repositories.
+
 ## Hooks
 
 | Hook | Trigger | Purpose |
